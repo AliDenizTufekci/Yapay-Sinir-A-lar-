@@ -1,1 +1,3 @@
-# Yapay-Sinir-A-lar-
+# Yapay-Sinir-Aglari
+
+
